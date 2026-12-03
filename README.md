@@ -12,11 +12,11 @@
 
 **Latest releases**
 <!-- releases:start -->
+- [Style pack v1 files](https://github.com/DanielOu1208/isoworld/releases/tag/pack-v1) · 2026-12-01
 - [Portals 0.1.3](https://github.com/DanielOu1208/portals/releases/tag/v0.1.3) · 2026-11-05
 - [droid-external-models v0.8.0](https://github.com/DanielOu1208/droid-external-models/releases/tag/v0.8.0) · 2026-11-04
 - [AeriVoice 0.2.6](https://github.com/DanielOu1208/aerivoice/releases/tag/v0.2.6) · 2026-11-03
 - [gray-chatgpt v0.1.0](https://github.com/DanielOu1208/gray-chatgpt/releases/tag/v0.1.0) · 2026-10-07
-- [DeepSeek Harness TUI v0.1.0](https://github.com/DanielOu1208/deepseek-harness-tui/releases/tag/v0.1.0) · 2026-08-16
 <!-- releases:end -->
 
 [danielou.dev](https://danielou.dev)
