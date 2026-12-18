@@ -12,11 +12,11 @@
 
 **Latest releases**
 <!-- releases:start -->
+- [Stardive 0.1.0 beta 1](https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1) · 2026-12-18
 - [droid-external-models v0.9.0](https://github.com/DanielOu1208/droid-external-models/releases/tag/v0.9.0) · 2026-12-03
 - [Style pack v1 files](https://github.com/DanielOu1208/isoworld/releases/tag/pack-v1) · 2026-12-01
 - [Portals 0.1.3](https://github.com/DanielOu1208/portals/releases/tag/v0.1.3) · 2026-11-05
 - [AeriVoice 0.2.6](https://github.com/DanielOu1208/aerivoice/releases/tag/v0.2.6) · 2026-11-03
-- [gray-chatgpt v0.1.0](https://github.com/DanielOu1208/gray-chatgpt/releases/tag/v0.1.0) · 2026-10-07
 <!-- releases:end -->
 
 [danielou.dev](https://danielou.dev)
