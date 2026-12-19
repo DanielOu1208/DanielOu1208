@@ -12,7 +12,7 @@
 
 **Latest releases**
 <!-- releases:start -->
-- [Stardive 0.1.0 beta 1](https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.1) · 2026-12-18
+- [Stardive 0.1.0 beta 2](https://github.com/DanielOu1208/stardive/releases/tag/v0.1.0-beta.2) · 2026-12-18
 - [droid-external-models v0.9.0](https://github.com/DanielOu1208/droid-external-models/releases/tag/v0.9.0) · 2026-12-03
 - [Style pack v1 files](https://github.com/DanielOu1208/isoworld/releases/tag/pack-v1) · 2026-12-01
 - [Portals 0.1.3](https://github.com/DanielOu1208/portals/releases/tag/v0.1.3) · 2026-11-05
